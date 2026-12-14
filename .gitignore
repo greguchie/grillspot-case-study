@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Secrets: never commit these
+.env*
+*.key
+
+# Private working notes (contain business details): keep local only
+appCOVER.md

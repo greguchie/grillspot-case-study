@@ -133,29 +133,6 @@ All samples: [samples/README.md](samples/README.md)
   <br><em>Admin orders list. Order numbers and totals are blurred.</em>
 </p>
 
-## What I learned
-
-### Coming from SwiftUI to React
-_To be written._
-
-### Designing a backend two apps can share
-_To be written._
-
-### Securing data with RLS
-_To be written._
-
-### Taking payments safely
-_To be written._
-
-### Real-time updates
-_To be written._
-
-### Building for slow connections
-_To be written._
-
-### What I'd do differently
-_To be written._
-
 ## Contact
 
 _To be added._

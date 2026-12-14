@@ -29,6 +29,6 @@ test("rejects a non-Nigerian-looking number", () => {
 });
 
 test("formatPhone groups the digits, and leaves anything unexpected alone", () => {
-  assert.equal(formatPhone("+2348010000001"), "+234 801 000 0001");
+  assert.equal(formatPhone("+2348012345678"), "+234 801 234 5678");
   assert.equal(formatPhone("0700-GRILL"), "0700-GRILL");
 });

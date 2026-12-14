@@ -18,7 +18,7 @@ export function normalizePhone(input: string): string | null {
   return null;
 }
 
-/** "+2348010000001" → "+234 801 000 0001", easier to read and say aloud. */
+/** "+2348012345678" → "+234 801 234 5678", easier to read and say aloud. */
 export function formatPhone(phone: string): string {
   return phone.replace(/^(\+234)(\d{3})(\d{3})(\d{4})$/, "$1 $2 $3 $4");
 }
